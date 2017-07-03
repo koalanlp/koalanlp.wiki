@@ -1,5 +1,5 @@
 # 단순 품사 분석 (POS Tagging with one package)
-모든 패키지가 품사 분석을 지원합니다. [Package 목록](./installation)
+모든 패키지가 품사 분석을 지원합니다. [Package 목록](./%EC%84%A4%EC%B9%98-(Installation))
 
 > __Note:__ 
 > * 형태소 분석의 결과는 세종 말뭉치의 지침에 따라 통합되었으며, 통합 태그와 각 분석기 태그의 비교표는 [![분석기별 품사비교표](https://img.shields.io/badge/%ED%92%88%EC%82%AC-%EB%B9%84%EA%B5%90%ED%91%9C-blue.svg?style=flat-square)](https://docs.google.com/spreadsheets/d/1OGM4JDdLk6URuegFKXg1huuKWynhg_EQnZYgTmG4h0s/edit?usp=sharing)에서 보실 수 있습니다.
